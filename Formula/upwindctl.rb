@@ -3,28 +3,28 @@
 class Upwindctl < Formula
   desc "Command-line interface for Upwind Security services"
   homepage "https://upwind.io"
-  version "0.46.0"
+  version "0.47.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://releases.upwind.io/upwindctl/v0.46.0/upwindctl-v0.46.0-darwin-arm64"
-      sha256 "6b81d9e2f0367d12f3d6cbd9a5a0cea7797460f886c23837784cc37fadb7b12b"
+      url "https://releases.upwind.io/upwindctl/v0.47.0/upwindctl-v0.47.0-darwin-arm64"
+      sha256 "2d477a8370bdd0d8d94548633d96239b77e2c4952907267ea2c2e1b6eb120727"
     end
     on_intel do
-      url "https://releases.upwind.io/upwindctl/v0.46.0/upwindctl-v0.46.0-darwin-amd64"
-      sha256 "ccebada5ad47979986d4d80337102ebef51adc74be496193c88336155fdc70f0"
+      url "https://releases.upwind.io/upwindctl/v0.47.0/upwindctl-v0.47.0-darwin-amd64"
+      sha256 "bc27b58597c28da9481b03beb8c2b3fde2a2b49c28d59b16e8298d089d06343e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://releases.upwind.io/upwindctl/v0.46.0/upwindctl-v0.46.0-linux-arm64"
-      sha256 "7843fe9c7cf443f52f4db7b74bb0b48a032aa49ff0b169c6f256c7267d666606"
+      url "https://releases.upwind.io/upwindctl/v0.47.0/upwindctl-v0.47.0-linux-arm64"
+      sha256 "65acf6007f2e9288f2eaec806a14a59f85a4c19eeca7e1331b11b682cb4155d1"
     end
     on_intel do
-      url "https://releases.upwind.io/upwindctl/v0.46.0/upwindctl-v0.46.0-linux-amd64"
-      sha256 "fe7df8b352e87fa6a7d2ad86bd80fd9d16c7767eb4bd1117cb4c80d14de31517"
+      url "https://releases.upwind.io/upwindctl/v0.47.0/upwindctl-v0.47.0-linux-amd64"
+      sha256 "38e9dfdd3d8ff389c414ec28dfa5f3af1ac4adb42fdcfbdd9b47f24936ad821e"
     end
   end
 
